@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Management Dashboard</title>
+    <link rel="stylesheet" href="exp16.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>📊 Project Admin Dashboard</h2>
+        <ul>
+            <li onclick="loadDashboard()">Dashboard</li>
+            <li onclick="loadTeam()">Team</li>
+            <li onclick="loadTasks()">Tasks</li>
+            <li onclick="loadProjects()">Projects</li>
+            <li onclick="loadSettings()">Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main Area -->
+    <div class="main">
+
+        <div class="header">
+            <h1 id="pageTitle">Dashboard Overview</h1>
+        </div>
+
+        <!-- Banner -->
+        <div class="banner">
+            <h2>Project Management Dashboard</h2>
+            <p>Monitor projects, tasks, and team performance</p>
+        </div>
+
+        <!-- Dynamic Content -->
+        <div id="contentArea"></div>
+
+    </div>
+
+</div>
+
+<script src="exp16.js"></script>
+</body>
+</html>
